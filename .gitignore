@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local config / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Extractor output
+snapshots/
+sz-snapshots/
+logs/
+*.log
